@@ -1,15 +1,11 @@
-# Thesaurus linguae Latinae
+# Thesaurus Linguae Latinae
 
-This experimental [TEI P5 XML transcription](tei/) preserves pages, columns, lines and headword locations in 60 [open-access PDFs](https://thesaurus.badw.de/en/tll-digital/tll-open-access.html). Codex combined OCR readings with embedded text, decoded typeset pages from font data and checked headwords against the Bavarian Academy’s index.
+This is an experimental [TEI P5 XML](tei/) transcription of the TLL. It was made primarily with OpenAI's Astra 6.3 model run in persistent mode over several days. The transcription preserves the pages, columns, lines and headword locations found in the 60 [open-access PDFs](https://thesaurus.badw.de/en/tll-digital/tll-open-access.html).
 
-## Estimated character error rate
+## Error Rate
 
-Codex separately transcribed four lines per sampled page across all 60 PDFs. No second editor verified these readings. The test counted character insertions, deletions and substitutions before later corrections.
-
-| Held-out pages | Lines | Edits / reference characters | Error rate |
-| ---: | ---: | ---: | ---: |
-| 240 | 960 | 69 / 64,402 | **0.107%** |
+The model estimated a character error rate of 0.107% based on a separate transcription of four lines per sampled page.
 
 ## License
 
-The source PDFs carry [CC BY-NC-ND 4.0](tei/LICENSE). It permits noncommercial sharing with attribution and prohibits sharing adaptations. This XML is for private study.
+The source PDFs are shared under [CC BY-NC-ND 4.0](tei/LICENSE). This license permits noncommercial sharing with attribution, including format change and the "technical modifications necessary"; but it prohibits sharing adaptations.
