@@ -4,7 +4,11 @@ This is an experimental [TEI P5 XML](tei/) transcription of the TLL. It was made
 
 ## Error Rate
 
-The model estimated a character error rate of 0.107% based on a separate transcription of four lines per sampled page.
+The estimated character error rate is **0.0238%**, about one error per 4,200 characters (95% confidence interval 0.0175%–0.0306%).
+
+A random sample of 4,800 dictionary lines from 1,200 pages across all 60 PDFs yielded **76 edits in 319,624 reference characters**. The count sums the minimum insertions, deletions and substitutions per line after Unicode NFC and whitespace normalization.
+
+The interval reflects page sampling only. The reference comes from the same model’s blind reading of the scans, with disagreements reviewed against the images. Without an independent human check, shared errors may go undetected. The estimate excludes omitted lines, markup and entry boundaries.
 
 ## License
 
